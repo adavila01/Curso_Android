@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">Android Views</string>
+    <string name="action_settings">Settings</string>
+    <string name="lblMensaje1">Una etiqueta cualquiera</string>
+    <string name="edtTexto1">Escriba un texto</string>
+    <string name="btnBoton1">Click aquí</string>
+    <string name="chkCheck1">Check en la casilla</string>
+    <string name="rbtRadioButton1">Botón de radio 1</string>
+    <string name="rbtRadioButton2">Botón de radio 2</string>
+    
+        
+</resources>

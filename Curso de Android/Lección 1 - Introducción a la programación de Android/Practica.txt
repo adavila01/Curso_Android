@@ -1,0 +1,34 @@
+--------------------------------
+Analice los siguientes concepto
+--------------------------------
+
+1.-	Que es android
+	a) Una maquina virtual
+	b) Un lenguaje de porogramacion
+	*c) Un sistema operativo
+
+2.- Android utiliza la maquina virtual de
+	a) Java
+	*b) Dalvik
+
+3.- El lenguaje nativo de apps de android es
+	*a) Java
+	b) C++
+	c) Visual .Net
+
+4.- Eclipse es
+	*a) Un IDE
+	b) Lenguaje de programacion
+	c) Creador de dispositivos virtuales
+
+--------------------------
+Haga la siguiente practica
+--------------------------
+
+*	Haga click en la opción virtual Device Manager 
+* Cree un nuevo dispositivo con las siguientes caracteristicas
+	-	Dispositivo: 480x800 WVGA
+	-	Tipo de destino: Android 2.3.3
+	-	CPU: AMR
+	- Ram: 512
+	- Almacenamiento primario: 1024

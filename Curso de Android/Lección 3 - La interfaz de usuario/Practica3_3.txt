@@ -1,0 +1,76 @@
+-------------------------
+Archivo activity_main.xml
+-------------------------
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical" >
+    <TextView 
+        android:id="@+id/lblTexto"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/lblTexto" 
+        />
+    <Button
+        android:id="@+id/btnClick"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/btnClick"
+        />
+</LinearLayout>
+---------------------
+Archivo strings.xml
+---------------------
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">Hola Mundo</string>
+    <string name="action_settings">Settings</string>
+    <string name="lblTexto">Hola Mundo!!!</string>
+    <string name="btnClick">Haga click aqui</string>
+
+</resources>
+-------------------------
+Archivo MainActivity.java
+-------------------------
+
+package com.example.hola.mundo; //el package debe llamarse como el de su proyecto
+
+import android.os.Bundle;
+import android.widget.*;
+import android.app.Activity;
+import android.view.View;
+import android.view.View.OnClickListener;
+
+
+public class MainActivity extends Activity implements OnClickListener {
+	
+	Button miboton;
+	
+	
+	@Override
+	protected void onCreate(Bundle savedInstanceState) {
+		super.onCreate(savedInstanceState);
+		setContentView(R.layout.activity_main);
+		miboton = (Button)findViewById(R.id.btnClick);
+		miboton.setOnClickListener(this);
+	}
+
+	@Override
+	public void onClick(View v) {
+		// TODO Auto-generated method stub
+		switch (v.getId()) {
+			case R.id.btnClick  :
+				TextView lblTexto = (TextView)findViewById(R.id.lblTexto);
+				//Toast.makeText(this, "Hola usuario", Toast.LENGTH_LONG).show();
+				lblTexto.setText("Aquí estoy");
+			
+			break;
+		} 
+		
+	}
+
+}
+
+

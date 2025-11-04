@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">Preferencias de Uduario</string>
+    <string name="action_settings">Settings</string>
+    <string name="edtNombre">Escriba su nombre</string>
+    <string name="edtEmail">Escriba su email</string>
+	<string name="btnGrabar">Grabar</string>
+	<string name="lblMensaje">Grabar</string>
+	<string name="msgToast" type="string">Datos guardados</string>
+	
+</resources>

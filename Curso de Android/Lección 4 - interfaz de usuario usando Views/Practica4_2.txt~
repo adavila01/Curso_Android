@@ -1,0 +1,108 @@
+-----------------------------------------
+activity_main.xml
+-----------------------------------------
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent" >
+    
+<TextView android:id="@+id/LblMensaje"
+    android:layout_width="fill_parent" 
+    android:layout_height="wrap_content" 
+    android:text="@string/LblMensaje" />
+    
+<Spinner android:id="@+id/CmbOpciones"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content" />
+
+</LinearLayout>
+
+
+-----------------------------------------
+Strings.xml
+-----------------------------------------
+
+
+-----------------------------------------
+MainActivity.java
+-----------------------------------------
+package com.example.listaspinner;
+
+import android.app.Activity;
+import android.os.Bundle;
+import android.view.View;
+import android.widget.AdapterView;
+import android.widget.AdapterView.OnItemClickListener;
+import android.widget.ArrayAdapter;
+import android.widget.ListView;
+import android.widget.Spinner;
+import android.widget.TextView;
+
+public class MainActivity extends Activity {
+
+    @Override
+    public void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_main);
+        
+        final TextView lblMensaje = (TextView)findViewById(R.id.LblMensaje);
+        
+        
+        //final String[] datos =  new String[]{"Elem1","Elem2","Elem3","Elem4","Elem5"};
+        final String[] datos = getResources().getStringArray(R.array.arr_datos);
+
+       /* Para el spinner */ // solo quite o ponga antes de estas barras un  (*) y una (/) 
+        ArrayAdapter<String> adaptador =
+            new ArrayAdapter<String>(this,
+                android.R.layout.simple_spinner_item, datos);
+
+        adaptador.setDropDownViewResource(
+                android.R.layout.simple_spinner_dropdown_item);
+
+        Spinner cmbOpciones = (Spinner)findViewById(R.id.CmbOpciones);
+        cmbOpciones.setAdapter(adaptador);
+       /* hasta aqui spinner */
+
+        
+        
+       /* Para el listview   // solo quite o ponga antes de estas barras un  (*) y una (/)  
+        ArrayAdapter<String> adaptador =
+            new ArrayAdapter<String>(this,
+                android.R.layout.simple_spinner_item, datos);
+    
+      ListView lstOpciones = (ListView)findViewById(R.id.lstOpciones);
+      lstOpciones.setAdapter(adaptador);
+      /*Hasta aqui listview*/
+      
+      
+      /* para spinner  */ // solo quite o ponga antes de estas barras un  (*) y una (/)  
+       cmbOpciones.setOnItemSelectedListener( 
+    		new AdapterView.OnItemSelectedListener() {  // para spinner
+	
+                public void onItemSelected(AdapterView<?> parent,
+                    android.view.View v, int position, long id) {
+                        lblMensaje.setText("Seleccionado: " + datos[position]);
+                }
+         
+                public void onNothingSelected(AdapterView<?> parent) {
+                    lblMensaje.setText("");
+                }
+        }); //cmbOpciones.setOnItemSelectedListener(...
+        
+       /* Hata aqui spinner*/
+
+      
+       /* para listview   // solo quite o ponga antes de estas barras un  (*) y una (/)
+      lstOpciones.setOnItemClickListener(new OnItemClickListener(){
+
+		@Override
+		public void onItemClick(AdapterView<?> a, View v, int position, long id) {
+			lblMensaje.setText("Seleccionado: " + datos[position]);
+		}
+		 
+    	  
+      }); // lstOpciones.setOnItemClickListener(...
+      /*Hasta aqui listview*/
+
+    }
+}

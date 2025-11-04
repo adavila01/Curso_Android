@@ -1,0 +1,52 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    tools:context=".MainActivity" >
+
+    <TextView
+        android:id="@+id/lblMensaje1"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/lblMensaje1" />
+    
+    <EditText 
+        android:id="@+id/edtTexto1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/edtTexto1" />
+	
+	<Button
+        android:id="@+id/btnBoton1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+	    android:text="@string/btnBoton1" />
+	
+	<CheckBox 
+        android:id="@+id/chkCheck1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+	    android:text="@string/chkCheck1" />
+	
+	<RadioGroup 
+	    android:id="@+id/rgpRadioGroup1"
+	    android:orientation="vertical"
+		android:layout_width="fill_parent"
+		android:layout_height="fill_parent" >
+
+		<RadioButton 
+		    android:id="@+id/rbtRadioButton1"
+		    android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:text="@string/rbtRadioButton1" />
+		
+		<RadioButton 
+		    android:id="@+id/rbtRadioButton2"
+		    android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:text="@string/rbtRadioButton2" />
+			    
+	</RadioGroup>
+	
+</LinearLayout>

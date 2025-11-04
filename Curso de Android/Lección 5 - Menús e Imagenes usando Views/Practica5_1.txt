@@ -1,0 +1,111 @@
+-----------------------------------------------------------------------
+Archivo activity_main.xml
+-----------------------------------------------------------------------
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    >
+
+    <TextView
+        android:id="@+id/lblMensaje"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/lblMensaje" />
+
+    <ImageView
+        android:id="@+id/imgImagen"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:contentDescription="@string/desc_imgs"
+        android:layout_marginTop="29dp"
+        android:src="@drawable/ic_launcher" />
+    
+    <ImageButton android:id="@+id/btnBoton3" 
+		android:layout_width="wrap_content" 
+		android:layout_height="wrap_content" 
+		android:contentDescription="@string/desc_imgs"
+		android:src="@drawable/ok" />
+		
+	<ToggleButton android:id="@+id/btnBoton4" 
+		android:textOn="ON"
+		android:textOff="OFF"  
+		android:padding="10dip"
+		android:layout_width="wrap_content" 
+		android:layout_height="wrap_content" 
+		android:background="@drawable/toggle_style"/>
+</LinearLayout>
+
+-----------------------------------------------------------------------
+Archivo Strings.xml
+-----------------------------------------------------------------------
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">Botones e imagenes</string>
+    <string name="action_settings">Settings</string>
+    <string name="lblMensaje">Un mensaje cualquiera</string>
+    <string name="desc_imgs">Descrición general</string>
+
+</resources>
+
+-----------------------------------------------------------------------
+Archivo toggle_style.xml
+-----------------------------------------------------------------------
+<?xml version="1.0" encoding="UTF-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_checked="false" android:drawable="@drawable/toggle_off" />
+    <item android:state_checked="true" android:drawable="@drawable/toggle_on" />
+</selector>
+
+-----------------------------------------------------------------------
+Archivo MainActivity.xml
+-----------------------------------------------------------------------
+package com.example.botonesimagenes;
+
+import android.os.Bundle;
+import android.view.View;
+import android.widget.ImageButton;
+import android.widget.TextView;
+import android.widget.ToggleButton;
+import android.app.Activity;
+
+
+public class MainActivity extends Activity {
+	
+	@Override
+	protected void onCreate(Bundle savedInstanceState) {
+		super.onCreate(savedInstanceState);
+		setContentView(R.layout.activity_main);
+		final TextView lblMensaje = (TextView)findViewById(R.id.lblMensaje);
+
+    final ImageButton btnBoton3 = (ImageButton)findViewById(R.id.btnBoton3);
+       
+    btnBoton3.setOnClickListener(new View.OnClickListener() {
+			@Override
+			public void onClick(View arg0)
+			{
+				lblMensaje.setText("Botón 3 pulsado!");
+			}
+		});
+        
+        final ToggleButton btnBoton4 = (ToggleButton)findViewById(R.id.btnBoton4);
+        
+        btnBoton4.setOnClickListener(new View.OnClickListener() {
+			@Override
+			public void onClick(View arg0)
+			{
+				if(btnBoton4.isChecked())
+					lblMensaje.setText("Botón 4: ON");
+				else
+					lblMensaje.setText("Botón 4: OFF");
+			}
+		});
+
+		
+		
+	} //onCreate(Bundle saved
+
+}
+

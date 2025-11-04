@@ -1,0 +1,30 @@
+--------------------------------
+Analice los siguientes concepto
+--------------------------------
+
+1.-	La carpeta src contine:
+	*a) Archivos java de la app.
+	b) Archivos binarios de la app.
+	c) Archivos xml da la app.
+
+2.- La carpeta /res/layout contiene:
+	a) La definicion en xml de los aspectos principales de la aplicacion.
+	b)	Ficheros en xml auxiliares de la aplicación.
+	*c) La definición en xml de las pantallas de la aplicacion.
+
+3.- Los views son analogos a:
+	*a) Controles
+	b) Pantallas
+	c) Sql-View
+
+4.- Los activitys son un analogo de:
+	a) Los eventos
+	*b) Las pantalla
+	c) Los controles
+
+5.- Los inten son:
+	a) Componentes destinados a detectar y reaccionar a mensajes globales
+	b) Mecanismos definidos para compartir datos entre aplicaciones
+	*c) Elemntos de comunicación entre componentes de android
+
+

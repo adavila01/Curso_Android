@@ -1,0 +1,42 @@
+<FrameLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	android:layout_width="fill_parent"
+	android:layout_height="fill_parent">
+		<EditText android:id="@+id/TxtNombre"
+			android:layout_width="fill_parent"
+			android:layout_height="fill_parent" />
+</FrameLayout>
+-------------------------------------------------
+<LinearLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	android:layout_width="fill_parent"
+	android:layout_height="fill_parent"
+	android:orientation="vertical">
+		<EditText android:id="@+id/TxtNombre"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content" />
+		<Button android:id="@+id/BtnAceptar"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content" />
+</LinearLayout>
+----------------------------------------------------
+<TableLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	android:layout_width="fill_parent"
+	android:layout_height="fill_parent"
+	android:stretchColumns="1" >
+	<TableRow>
+		<TextView android:text="Celda 1.1" />
+		<TextView android:text="Celda 1.2" />
+	</TableRow>
+	<TableRow>
+		<TextView android:text="Celda 2.1" />
+		<TextView android:text="Celda 2.2" />
+	</TableRow>
+		<TableRow>
+	<TextView android:text="Celda 3"
+		android:layout_span="2" />
+	</TableRow>
+</TableLayout>
+
+

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent" >
+
+    <Button
+        android:id="@+id/btnEnviar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentRight="true"
+        android:layout_marginBottom="125dp"
+        android:layout_marginRight="42dp"
+        android:text="Enviar" />
+
+    <EditText
+        android:id="@+id/edtTelenono"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="60dp"
+        android:layout_toLeftOf="@+id/btnEnviar"
+        android:ems="10" />
+
+    <TextView
+        android:id="@+id/textView1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignLeft="@+id/edtTelenono"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="27dp"
+        android:text="# Telefónico" />
+
+    <EditText
+        android:id="@+id/edtMensaje"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_above="@+id/btnEnviar"
+        android:layout_alignParentLeft="true"
+        android:layout_marginBottom="32dp"
+        android:ems="10"
+        android:inputType="textMultiLine"
+        android:minLines="5" >
+
+        <requestFocus />
+    </EditText>
+
+    <TextView
+        android:id="@+id/textView2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_above="@+id/edtMensaje"
+        android:layout_alignLeft="@+id/edtTelenono"
+        android:layout_marginBottom="14dp"
+        android:text="Texto" />
+
+</RelativeLayout>
